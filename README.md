@@ -1,16 +1,68 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/terminal.gif" alt="Harsh H4X • Cloud security, digital forensics and threat intelligence" width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/harsh-h4x?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-111820?style=for-the-badge&logo=github&logoColor=7DFFB3"></a>
+  <a href="https://github.com/harsh-h4x/NoteGhost"><img alt="NoteGhost" src="https://img.shields.io/badge/NOTEGHOST-111820?style=for-the-badge&logo=rust&logoColor=7DFFB3"></a>
+  <img alt="Profile hits (not unique visitors)" src="https://komarev.com/ghpvc/?username=harsh-h4x&label=PROFILE%20HITS&color=16271f&style=for-the-badge">
+</p>
 
-<!--
-**harsh-h4x/harsh-h4x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## `> whoami`
 
-Here are some ideas to get you started:
+**Harsh Sharma** · Cybersecurity practitioner and instructor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work on cloud security, threat intelligence, Windows forensics and security tooling. I teach practical cybersecurity, investigate evidence, and build small tools that solve real problems. I prefer reproducible findings over exaggerated claims.
+
+```text
+[FOCUS]   Cloud security / DFIR / Threat intelligence
+[BUILD]   Open-source security utilities and defensive workflows
+[METHOD]  Inspect > Verify > Document > Improve
+```
+
+## `> ls ./projects`
+
+<a href="https://github.com/harsh-h4x/NoteGhost">
+  <img src="./assets/noteghost-card.svg" alt="NoteGhost: Windows Notepad artifact recovery and verifiable evidence exports" width="100%">
+</a>
+
+<p align="left">
+  <a href="https://github.com/harsh-h4x/NoteGhost"><img alt="Repository stars" src="https://img.shields.io/github/stars/harsh-h4x/NoteGhost?style=flat-square&color=70e5a5&label=stars"></a>
+  <a href="https://github.com/harsh-h4x/NoteGhost/network/members"><img alt="Repository forks" src="https://img.shields.io/github/forks/harsh-h4x/NoteGhost?style=flat-square&color=70e5a5&label=forks"></a>
+  <a href="https://github.com/harsh-h4x/NoteGhost/actions"><img alt="NoteGhost CI" src="https://github.com/harsh-h4x/NoteGhost/actions/workflows/ci.yml/badge.svg"></a>
+</p>
+
+**NoteGhost** is an open-source, read-only Windows utility for exploring surviving Notepad artifacts, retained edits, Recycle Bin records and experimental NTFS recovery. Its offline CLI exports evidence bundles with SHA-256 verification. The current source is a release candidate; recovery is not guaranteed.
+
+[Explore source](https://github.com/harsh-h4x/NoteGhost) · [Release history](https://github.com/harsh-h4x/NoteGhost/releases) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
+
+## `> cat ./toolbox`
+
+<details open>
+<summary><strong>Cloud & infrastructure</strong></summary>
+<br>
+AWS · Azure · GCP · Docker · Kubernetes · Terraform · GitHub Actions · Linux
+</details>
+<details>
+<summary><strong>Threat intelligence & DFIR</strong></summary>
+<br>
+MITRE ATT&amp;CK · IOC analysis · Sigma · Wireshark · Ghidra · OSINT · Incident timelines
+</details>
+<details>
+<summary><strong>Engineering</strong></summary>
+<br>
+Rust · Python · Bash · SQL · Git · FastAPI · TypeScript
+</details>
+
+## `> git status`
+
+<p align="center">
+  <a href="https://github.com/harsh-h4x?tab=overview"><img alt="GitHub contributions" src="https://github-readme-stats.vercel.app/api?username=harsh-h4x&show_icons=true&hide_border=true&bg_color=0b1117&title_color=7dffb3&text_color=c9d1d9&icon_color=7dffb3&hide=prs,issues&hide_rank=true"></a>
+</p>
+
+Public stats are supplied by a third-party cached card; profile hits count image requests, not unique visitors. GitHub’s native contribution activity below is authoritative for activity shown on the profile.
+
+## `> connect`
+
+Feedback, ideas and contributions are welcome on my public repositories. Use authorized environments, synthetic reproductions and responsible disclosure. No private evidence in public issues.
+
+<p align="center"><sub>harsh-h4x // build with evidence, not noise.</sub></p>

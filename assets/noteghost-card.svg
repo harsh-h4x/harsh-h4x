@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="176" viewBox="0 0 960 176" role="img" aria-labelledby="title desc">
+<title id="title">NoteGhost</title><desc id="desc">Windows artifact recovery, read-only review, SHA-256 evidence exports.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101b20"/><stop offset="1" stop-color="#0a1015"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="174" rx="14" fill="url(#bg)" stroke="#2c4a3e" stroke-width="2"/>
+<rect x="20" y="18" width="138" height="140" rx="12" fill="#101922" stroke="#2c4a3e"/>
+<g fill="none" stroke="#7dffb3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M59 39h46l18 18v73H59z M105 39v19h18 M71 73h39 M71 88h22 M71 103h18"/><circle cx="113" cy="111" r="19" fill="#101922"/><path d="m127 125 13 13"/></g>
+<text x="184" y="40" fill="#7dffb3" font-family="monospace" font-size="13" letter-spacing="2">PROJECT // 01    •    RUST</text>
+<text x="184" y="81" fill="#f1f7f2" font-family="monospace" font-size="35" font-weight="bold">NoteGhost</text>
+<text x="184" y="111" fill="#b4c9bf" font-family="monospace" font-size="18">Windows Notepad forensic recovery</text>
+<text x="184" y="138" fill="#8fa69b" font-family="monospace" font-size="14">Read-only analysis  /  NTFS images  /  SHA-256 verification</text>
+<rect x="755" y="34" width="180" height="32" rx="5" fill="#173527"/><text x="845" y="55" text-anchor="middle" fill="#87ebb1" font-family="monospace" font-weight="bold" font-size="13">RELEASE CANDIDATE</text>
+</svg>
