@@ -41,11 +41,15 @@ Five distinct open-source preview projects with reusable APIs, test suites and v
 
 | Project | Practical use | Package |
 | --- | --- | --- |
-| [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [Python wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.2.0) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
-| [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [Python wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.2.0) |
-| [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go package docs](https://pkg.go.dev/github.com/harsh-h4x/ConfigTally@v0.2.0) · [binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.2.0) |
-| [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [Rust crate and CLI](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.2.0) |
-| [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [Python wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.2.0) |
+| [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [Python wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.3.0) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
+| [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [Python wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.3.1) |
+| [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go package docs](https://pkg.go.dev/github.com/harsh-h4x/ConfigTally@v0.2.0) · [binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.3.0) |
+| [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [Rust crate and CLI](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.3.0) |
+| [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [Python wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.3.0) |
+
+### Try the toolkit together
+
+[**DefensiveOps Lab**](https://github.com/harsh-h4x/DefensiveOps-Lab) combines six pinned releases into a repeatable offline classroom exercise. It includes synthetic fixtures, a reproducible runner, SHA-256 package checks, tested outputs and an instructor worksheet. [See the verified run](https://github.com/harsh-h4x/DefensiveOps-Lab/blob/main/docs/verified-transcript.txt).
 
 ## `> cat ./research-ledger`
 
