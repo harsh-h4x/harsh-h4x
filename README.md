@@ -33,7 +33,21 @@ I work on cloud security, threat intelligence, Windows forensics and security to
 
 **NoteGhost** is an open-source, read-only Windows utility for exploring surviving Notepad artifacts, retained edits, Recycle Bin records and experimental NTFS recovery. Its offline CLI exports evidence bundles with SHA-256 verification. The current source is a release candidate; recovery is not guaranteed.
 
-[Explore source](https://github.com/harsh-h4x/NoteGhost) · [Release history](https://github.com/harsh-h4x/NoteGhost/releases) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
+[Explore source](https://github.com/harsh-h4x/NoteGhost) · [Download release candidate](https://github.com/harsh-h4x/NoteGhost/releases/tag/v1.0.0-rc.1) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
+
+## `> cat ./research-ledger`
+
+Public research contributions and issue reports, with links to the original records. Status reflects the public tracker; a report is not a claim of a confirmed CVE or bounty.
+
+| Research / contribution | Activity | Status |
+| --- | --- | --- |
+| [EndeavourOS PKGBUILDS #386](https://github.com/endeavouros-team/PKGBUILDS/issues/386) | Security issue report concerning privileged command construction | Reported / open |
+| [nbind #145](https://github.com/charto/nbind/issues/145) | Runtime crash issue report | Reported / open |
+| [NoteGhost #1](https://github.com/harsh-h4x/NoteGhost/pull/1) | Open-source forensic recovery and evidence-review release candidate | Merged |
+
+I document reproducible findings and support responsible disclosure. Private vulnerability reports, client evidence and pending embargoed details are intentionally not published here.
+
+[Public issue activity](https://github.com/issues?q=is%3Aissue+author%3Aharsh-h4x) · [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3Aharsh-h4x)
 
 ## `> cat ./toolbox`
 
