@@ -53,13 +53,13 @@ MITRE ATT&amp;CK · IOC analysis · Sigma · Wireshark · Ghidra · OSINT · Inc
 Rust · Python · Bash · SQL · Git · FastAPI · TypeScript
 </details>
 
-## `> git status`
+## `> github-cli dash`
 
 <p align="center">
-  <a href="https://github.com/harsh-h4x?tab=overview"><img alt="GitHub contributions" src="https://github-readme-stats.vercel.app/api?username=harsh-h4x&show_icons=true&hide_border=true&bg_color=0b1117&title_color=7dffb3&text_color=c9d1d9&icon_color=7dffb3&hide=prs,issues&hide_rank=true"></a>
+  <a href="https://github.com/harsh-h4x?tab=overview"><img alt="Live terminal dashboard: public profile, GitHub activity, streak and languages" src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=harsh-h4x&amp;theme=mac&amp;exclude=nbind,harsh-h4x" width="100%"></a>
 </p>
 
-Public stats are supplied by a third-party cached card; profile hits count image requests, not unique visitors. GitHub’s native contribution activity below is authoritative for activity shown on the profile.
+<sub>Dashboard powered by <a href="https://github.com/seuthootDev/github-readme-insight-terminal-ascii">GitHub README Insight Terminal ASCII</a>, featured in the <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Awesome GitHub Profile README</a> collection. Public GitHub data is cached; the profile-hit badge counts requests, not unique visitors. <a href="https://github.com/harsh-h4x?tab=overview">Native contributions</a> remain the underlying activity record. The language mix excludes the profile repository and the nbind fork.</sub>
 
 ## `> connect`
 
