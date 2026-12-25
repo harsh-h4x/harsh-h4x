@@ -39,7 +39,7 @@ I work on cloud security, threat intelligence, Windows forensics and security to
 
 ### Defensive engineering utilities
 
-Five distinct open-source preview projects with reusable APIs, test suites and versioned packages. Built for authorized, offline workflows; releases document their capabilities and limitations.
+Six distinct open-source preview projects with reusable APIs, test suites and versioned packages. Built for authorized, offline workflows; releases document their capabilities and limitations.
 
 | Project | Practical use | Package |
 | --- | --- | --- |
