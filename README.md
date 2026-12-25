@@ -33,7 +33,7 @@ I work on cloud security, threat intelligence, Windows forensics and security to
 
 **NoteGhost** is an open-source, read-only Windows utility for exploring surviving Notepad artifacts, retained edits, Recycle Bin records and experimental NTFS recovery. Its offline CLI exports evidence bundles with SHA-256 verification. The current source is a release candidate; recovery is not guaranteed.
 
-[Explore source](https://github.com/harsh-h4x/NoteGhost) · [Download release candidate](https://github.com/harsh-h4x/NoteGhost/releases/tag/v1.0.0-rc.1) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
+[Explore source](https://github.com/harsh-h4x/NoteGhost) · [Download release candidate](https://github.com/harsh-h4x/NoteGhost/releases/tag/v1.0.0-rc.1) · [GitHub Package (CLI)](https://github.com/users/harsh-h4x/packages/container/package/noteghost-cli) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
 
 ## `> cat ./research-ledger`
 
@@ -44,6 +44,7 @@ Public research contributions and issue reports, with links to the original reco
 | [EndeavourOS PKGBUILDS #386](https://github.com/endeavouros-team/PKGBUILDS/issues/386) | Security issue report concerning privileged command construction | Reported / open |
 | [nbind #145](https://github.com/charto/nbind/issues/145) | Runtime crash issue report | Reported / open |
 | [NoteGhost #1](https://github.com/harsh-h4x/NoteGhost/pull/1) | Open-source forensic recovery and evidence-review release candidate | Merged |
+| [Microsoft WinGet #517218](https://github.com/microsoft/winget-pkgs/pull/517218) | NoteGhost preview package contribution | Submitted / open |
 
 I document reproducible findings and support responsible disclosure. Private vulnerability reports, client evidence and pending embargoed details are intentionally not published here.
 
