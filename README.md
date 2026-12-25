@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://github.com/harsh-h4x?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-111820?style=for-the-badge&logo=github&logoColor=7DFFB3"></a>
   <a href="https://github.com/harsh-h4x/NoteGhost"><img alt="NoteGhost" src="https://img.shields.io/badge/NOTEGHOST-111820?style=for-the-badge&logo=rust&logoColor=7DFFB3"></a>
-  <img alt="Profile hits (not unique visitors)" src="https://komarev.com/ghpvc/?username=harsh-h4x&label=PROFILE%20HITS&color=16271f&style=for-the-badge">
+  <a href="https://hits.sh/github.com/harsh-h4x/"><img alt="Profile hits (not unique visitors)" src="https://hits.sh/github.com/harsh-h4x.svg?style=for-the-badge&label=PROFILE%20HITS&color=16271f&labelColor=111820"></a>
 </p>
 
 ## `> whoami`
