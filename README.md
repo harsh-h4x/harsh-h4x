@@ -7,6 +7,8 @@
   <a href="https://hits.sh/github.com/harsh-h4x/"><img alt="Profile hits (not unique visitors)" src="https://hits.sh/github.com/harsh-h4x.svg?style=for-the-badge&label=PROFILE%20HITS&color=16271f&labelColor=111820"></a>
 </p>
 
+**[Explore the live interactive project portfolio ↗](https://harsh-h4x.github.io/)**
+
 ## `> whoami`
 
 **Harsh Sharma** · Cybersecurity practitioner and instructor.
@@ -43,7 +45,8 @@ Five distinct open-source preview projects with reusable APIs, test suites and v
 | --- | --- | --- |
 | [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [Python wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.3.0) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
 | [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [Python wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.3.1) |
-| [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go package docs](https://pkg.go.dev/github.com/harsh-h4x/ConfigTally@v0.2.0) · [binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.3.0) |
+| [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go package docs](https://pkg.go.dev/github.com/harsh-h4x/ConfigTally@v0.3.0) · [binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.3.0) |
+| [WinEventLedger](https://github.com/harsh-h4x/WinEventLedger) | Privacy-conscious Windows Event XML summary from authorized exports | [Go module and binaries](https://github.com/harsh-h4x/WinEventLedger/releases/tag/v0.1.0) |
 | [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [Rust crate and CLI](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.3.0) |
 | [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [Python wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.3.0) |
 
