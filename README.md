@@ -35,6 +35,18 @@ I work on cloud security, threat intelligence, Windows forensics and security to
 
 [Explore source](https://github.com/harsh-h4x/NoteGhost) · [Download release candidate](https://github.com/harsh-h4x/NoteGhost/releases/tag/v1.0.0-rc.1) · [GitHub Package (CLI)](https://github.com/users/harsh-h4x/packages/container/package/noteghost-cli) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
 
+### Defensive engineering utilities
+
+Five distinct open-source preview projects with reusable APIs, test suites and versioned packages. Built for authorized, offline workflows; releases document their capabilities and limitations.
+
+| Project | Practical use | Package |
+| --- | --- | --- |
+| [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [Python wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.1.1) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
+| [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [Python wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.1.0) |
+| [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go module and binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.1.0) |
+| [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [Rust crate and CLI](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.1.0) |
+| [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [Python wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.1.0) |
+
 ## `> cat ./research-ledger`
 
 Public research contributions and issue reports, with links to the original records. Status reflects the public tracker; a report is not a claim of a confirmed CVE or bounty.
