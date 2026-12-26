@@ -56,8 +56,6 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 | --- | --- | --- |
 | [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
 | [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
-| [VintageLite](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF) | Experimental 1.5B Qwen-derived GGUF with custom quantization calibration; not newly trained | [Hugging Face model](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF) |
-| [PocketAlert](https://huggingface.co/Vintageitself/PocketAlert) | Compact experimental classifier trained and evaluated using synthetic examples | [Interactive demo](https://huggingface.co/spaces/Vintageitself/PocketAlert) |
 
 ### Try the toolkit together
 
@@ -79,6 +77,27 @@ Each demo is a replay of real output with synthetic inputs, not a simulated prod
 | EnterpriseOps-MCP | [Five MCP tools across three servers](https://github.com/harsh-h4x/EnterpriseOps-MCP/tree/main/docs/demo) |
 | DefensiveOps Lab | [Integrated synthetic lab](https://github.com/harsh-h4x/DefensiveOps-Lab/tree/main/docs/demo) |
 | ThinkDock | [Offline mock-provider demo](https://github.com/harsh-h4x/ThinkDock/blob/main/docs/OFFLINE_DEMO.md) |
+
+## `> ls ./models`
+
+<p align="left"><a href="https://huggingface.co/Vintageitself"><img alt="Hugging Face model portfolio" src="https://img.shields.io/badge/Hugging%20Face-Vintageitself-FFC84D?style=for-the-badge&amp;logo=huggingface"></a></p>
+
+### VintageLite 1.5B IT — local GGUF
+
+[![Model weights](https://img.shields.io/badge/GGUF-Q4__K__M-70e5a5?style=flat-square)](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF) · [Model card and download](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF)
+
+A compact instruction-model experiment based on Qwen2.5 1.5B, with custom quantization calibration for local inference. It is a derivative quantization, not a newly pretrained foundation model.
+
+- **Artifact:** `VintageLite-1.5B-Q4_K_M.gguf` · 1,117,327,488 bytes (~1.12 GB).
+- **Runtime:** llama.cpp-compatible GGUF inference. A Colab smoke run completed 102 generated tokens at 7.40 tokens/s; hardware/thread settings were not recorded, so this is not a comparative benchmark.
+- **Integrity:** SHA-256 `ab6a8463765fa5bf904a7aa5e45e9b9b7abde893d70336ca8210b23ed253c913`.
+
+### PocketAlert — tiny classifier prototype
+
+[Model card](https://huggingface.co/Vintageitself/PocketAlert) · [Interactive Space](https://huggingface.co/spaces/Vintageitself/PocketAlert)
+
+A lightweight experimental classifier for alert triage, with a 1,496-byte artifact and a browser demonstration. Trained on 32 synthetic examples and evaluated on 16 synthetic holdout examples (15/16 correct). This is a demonstration, not a real-world accuracy or production-readiness claim.
+
 
 ## `> cat ./research-ledger`
 
