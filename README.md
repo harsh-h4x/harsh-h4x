@@ -109,6 +109,8 @@ A lightweight experimental classifier for alert triage, with a 1,496-byte artifa
 
 ## `> cat ./research-ledger`
 
+[**Temporal Leakage in Regional Cloud Incident Benchmarks**](https://github.com/harsh-h4x/RegionalCloudStatus-Lab) — longitudinal author-review research manuscript and reproducibility companion: 5,023 valid archival snapshots, 200 eligible incidents and 811 active updates. Independently calculated from the pinned public archive; five figures, LaTeX source and aggregate result tables. Not peer reviewed; no DOI or journal acceptance claimed.
+
 Public research contributions and issue reports, with links to the original records. Status reflects the public tracker; a report is not a claim of a confirmed CVE or bounty.
 
 | Research / contribution | Activity | Status |
