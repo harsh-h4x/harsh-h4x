@@ -63,6 +63,23 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 
 [**DefensiveOps Lab**](https://github.com/harsh-h4x/DefensiveOps-Lab) combines six pinned releases into a repeatable offline classroom exercise. It includes synthetic fixtures, a reproducible runner, SHA-256 package checks, tested outputs and an instructor worksheet. [See the verified run](https://github.com/harsh-h4x/DefensiveOps-Lab/blob/main/docs/verified-transcript.txt).
 
+### Verified product demos
+
+Each demo is a replay of real output with synthetic inputs, not a simulated production incident. Inspect the commands, transcript, and limitations in the linked project.
+
+| Tool | Demo |
+| --- | --- |
+| NoteGhost | [Offline CLI workflow](https://github.com/harsh-h4x/NoteGhost/blob/main/docs/CLI_DEMO.md) |
+| RunbookQuill | [MCP search and section retrieval](https://github.com/harsh-h4x/RunbookQuill/blob/main/assets/terminal-demo.gif) |
+| RelicGate | [Integrity verification, success and mismatch](https://github.com/harsh-h4x/RelicGate/blob/main/assets/terminal-demo.gif) |
+| ShareLog Scrub | [Redaction and no-overwrite protection](https://github.com/harsh-h4x/sharelog-scrub/blob/main/assets/terminal-demo.gif) |
+| ConfigTally | [Configuration drift](https://github.com/harsh-h4x/ConfigTally/blob/main/docs/synthetic-workflow.md) |
+| WinEventLedger | [Event XML summary](https://github.com/harsh-h4x/WinEventLedger/blob/main/docs/synthetic-workflow.md) |
+| ChronoTriage | [Incident timeline](https://github.com/harsh-h4x/ChronoTriage/blob/main/docs/synthetic-workflow.md) |
+| EnterpriseOps-MCP | [Five MCP tools across three servers](https://github.com/harsh-h4x/EnterpriseOps-MCP/tree/main/docs/demo) |
+| DefensiveOps Lab | [Integrated synthetic lab](https://github.com/harsh-h4x/DefensiveOps-Lab/tree/main/docs/demo) |
+| ThinkDock | [Offline mock-provider demo](https://github.com/harsh-h4x/ThinkDock/blob/main/docs/OFFLINE_DEMO.md) |
+
 ## `> cat ./research-ledger`
 
 Public research contributions and issue reports, with links to the original records. Status reflects the public tracker; a report is not a claim of a confirmed CVE or bounty.
