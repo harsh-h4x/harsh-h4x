@@ -57,9 +57,15 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 | [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
 | [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
 
+### Evidence integrity and reproducibility
+
+[**ReceiptChainLab**](https://github.com/harsh-h4x/ReceiptChainLab) — an offline educational hash-chain receipt verifier with synthetic fixtures, sample reports and 20 passing unit tests. This is not a distributed blockchain or audited production system.
+
+[**RelicGate GitHub Action**](https://github.com/harsh-h4x/RelicGate/blob/main/docs/GITHUB_ACTION.md) — a local release integrity integration, verified with synthetic tests; no Marketplace listing claimed.
+
 ### Try the toolkit together
 
-[**DefensiveOps Lab**](https://github.com/harsh-h4x/DefensiveOps-Lab) combines six pinned releases into a repeatable offline classroom exercise. It includes synthetic fixtures, a reproducible runner, SHA-256 package checks, tested outputs and an instructor worksheet. [See the verified run](https://github.com/harsh-h4x/DefensiveOps-Lab/blob/main/docs/verified-transcript.txt).
+[**DefensiveOps Lab**](https://github.com/harsh-h4x/DefensiveOps-Lab) combines six pinned releases into a repeatable offline classroom exercise. It includes synthetic fixtures, a reproducible runner, SHA-256 package checks, tested outputs and an instructor worksheet. [See the verified run](https://github.com/harsh-h4x/DefensiveOps-Lab/blob/main/docs/verified-transcript.txt) · [Wiki & reusable template guide](https://github.com/harsh-h4x/DefensiveOps-Lab/wiki).
 
 ### Verified product demos
 
@@ -81,6 +87,8 @@ Each demo is a replay of real output with synthetic inputs, not a simulated prod
 ## `> ls ./models`
 
 <p align="left"><a href="https://huggingface.co/Vintageitself"><img alt="Hugging Face model portfolio" src="https://img.shields.io/badge/Hugging%20Face-Vintageitself-FFC84D?style=for-the-badge&amp;logo=huggingface"></a></p>
+
+[**Vintage Model Lab**](https://github.com/harsh-h4x/Vintage-Model-Lab) — model provenance, local inference and evaluation scripts, and tested synthetic fixtures. Model weights remain in their original Hugging Face repositories.
 
 ### VintageLite 1.5B IT — local GGUF
 
