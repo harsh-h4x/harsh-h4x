@@ -56,10 +56,13 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 | --- | --- | --- |
 | [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
 | [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
+| [PermitLedger](https://github.com/harsh-h4x/PermitLedger) | Offline audit of sanitized agent approvals and supplied action observations; no execution or live authorization | [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/PermitLedger/releases/tag/v0.1.0) |
 
 ### Evidence integrity and reproducibility
 
 [**ReceiptChainLab**](https://github.com/harsh-h4x/ReceiptChainLab) — an offline educational hash-chain receipt verifier with synthetic fixtures, sample reports and 20 passing unit tests. This is not a distributed blockchain or audited production system.
+
+[**MerkleCaseChain**](https://github.com/harsh-h4x/MerkleCaseChain) — offline educational evidence ledger with Merkle proofs, hash-linked batches and simulated local voting; Python CLI/library and two read-only MCP tools. [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/MerkleCaseChain/releases/tag/v0.1.0). Not a distributed consensus implementation or production authenticity guarantee.
 
 [**RelicGate GitHub Action**](https://github.com/harsh-h4x/RelicGate/blob/main/docs/GITHUB_ACTION.md) — a local release integrity integration, verified with synthetic tests; no Marketplace listing claimed.
 
@@ -85,6 +88,8 @@ Each demo is a replay of real output with synthetic inputs, not a simulated prod
 | ThinkDock | [Offline mock-provider demo](https://github.com/harsh-h4x/ThinkDock/blob/main/docs/OFFLINE_DEMO.md) |
 | ReceiptChainLab | [Receipt verification and tamper rejection](https://github.com/harsh-h4x/ReceiptChainLab/blob/main/assets/terminal-demo.gif) |
 | Vintage Model Lab | [Toy-fixture inference and abstention](https://github.com/harsh-h4x/Vintage-Model-Lab/blob/main/assets/terminal-demo.gif) |
+| PermitLedger | [Synthetic audit transcript](https://github.com/harsh-h4x/PermitLedger/blob/main/assets/terminal-demo.txt) |
+| MerkleCaseChain | [Synthetic Merkle proof and simulated voting demo](https://github.com/harsh-h4x/MerkleCaseChain/blob/main/docs/demo-transcript.txt) |
 
 ## `> ls ./models`
 
@@ -120,6 +125,7 @@ Public research contributions and issue reports, with links to the original reco
 | [EndeavourOS PKGBUILDS #386](https://github.com/endeavouros-team/PKGBUILDS/issues/386) | Security issue report concerning privileged command construction | Reported / open |
 | [nbind #145](https://github.com/charto/nbind/issues/145) | Runtime crash issue report | Reported / open |
 | [NoteGhost #1](https://github.com/harsh-h4x/NoteGhost/pull/1) | Open-source forensic recovery and evidence-review release candidate | Merged |
+| [FirstIssue.dev #182](https://github.com/anmolsah/firstissue.dev/pull/182) | Documentation contribution: reviewing draft PRs with GitHub CLI | Merged upstream |
 | [Microsoft WinGet #517218](https://github.com/microsoft/winget-pkgs/pull/517218) | NoteGhost preview package contribution | Submitted / open |
 
 I document reproducible findings and support responsible disclosure. Private vulnerability reports, client evidence and pending embargoed details are intentionally not published here.
