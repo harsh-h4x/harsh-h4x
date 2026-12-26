@@ -43,12 +43,21 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 
 | Project | Practical use | Package |
 | --- | --- | --- |
-| [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [Python wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.3.0) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
-| [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [Python wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.3.1) |
+| [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [PyPI](https://pypi.org/project/relicgate/0.3.0/) · [wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.3.0) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
+| [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [PyPI](https://pypi.org/project/sharelog-scrub/0.3.1/) · [wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.3.1) |
 | [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go package docs](https://pkg.go.dev/github.com/harsh-h4x/ConfigTally@v0.3.0) · [binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.3.0) |
 | [WinEventLedger](https://github.com/harsh-h4x/WinEventLedger) | Privacy-conscious Windows Event XML summary from authorized exports | [Official Go package](https://pkg.go.dev/github.com/harsh-h4x/WinEventLedger@v0.1.0) · [binaries](https://github.com/harsh-h4x/WinEventLedger/releases/tag/v0.1.0) |
-| [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [Rust crate and CLI](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.3.0) |
-| [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [Python wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.3.0) |
+| [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [crates.io](https://crates.io/crates/chronotriage/0.3.0) · [release](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.3.0) |
+| [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [PyPI](https://pypi.org/project/runbookquill/0.3.0/) · [wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.3.0) |
+
+### MCP tools & AI development
+
+| Project | Scope | Release |
+| --- | --- | --- |
+| [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
+| [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
+| [VintageLite](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF) | Experimental 1.5B Qwen-derived GGUF with custom quantization calibration; not newly trained | [Hugging Face model](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF) |
+| [PocketAlert](https://huggingface.co/Vintageitself/PocketAlert) | Compact experimental classifier trained and evaluated using synthetic examples | [Interactive demo](https://huggingface.co/spaces/Vintageitself/PocketAlert) |
 
 ### Try the toolkit together
 
