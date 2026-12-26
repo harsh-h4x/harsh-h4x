@@ -83,6 +83,8 @@ Each demo is a replay of real output with synthetic inputs, not a simulated prod
 | EnterpriseOps-MCP | [Five MCP tools across three servers](https://github.com/harsh-h4x/EnterpriseOps-MCP/tree/main/docs/demo) |
 | DefensiveOps Lab | [Integrated synthetic lab](https://github.com/harsh-h4x/DefensiveOps-Lab/tree/main/docs/demo) |
 | ThinkDock | [Offline mock-provider demo](https://github.com/harsh-h4x/ThinkDock/blob/main/docs/OFFLINE_DEMO.md) |
+| ReceiptChainLab | [Receipt verification and tamper rejection](https://github.com/harsh-h4x/ReceiptChainLab/blob/main/assets/terminal-demo.gif) |
+| Vintage Model Lab | [Toy-fixture inference and abstention](https://github.com/harsh-h4x/Vintage-Model-Lab/blob/main/assets/terminal-demo.gif) |
 
 ## `> ls ./models`
 
