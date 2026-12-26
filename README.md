@@ -57,6 +57,7 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 | [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
 | [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
 | [PermitLedger](https://github.com/harsh-h4x/PermitLedger) | Offline audit of sanitized agent approvals and supplied action observations; no execution or live authorization | [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/PermitLedger/releases/tag/v0.1.0) |
+| [SeshatRecordBench](https://github.com/harsh-h4x/SeshatRecordBench) | Synthetic evidence-reasoning benchmark; 60 fictional cases and deterministic scoring | [GitHub release](https://github.com/harsh-h4x/SeshatRecordBench/releases/tag/v0.1.0) · [Hugging Face dataset](https://huggingface.co/datasets/Vintageitself/SeshatRecordBench) |
 
 ### Evidence integrity and reproducibility
 
@@ -65,6 +66,8 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 [**MerkleCaseChain**](https://github.com/harsh-h4x/MerkleCaseChain) — offline educational evidence ledger with Merkle proofs, hash-linked batches and simulated local voting; Python CLI/library and two read-only MCP tools. [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/MerkleCaseChain/releases/tag/v0.1.0). Not a distributed consensus implementation or production authenticity guarantee.
 
 [**RelicGate GitHub Action**](https://github.com/harsh-h4x/RelicGate/blob/main/docs/GITHUB_ACTION.md) — a local release integrity integration, verified with synthetic tests; no Marketplace listing claimed.
+
+[**KlepsydraBounds**](https://github.com/harsh-h4x/KlepsydraBounds) — dependency-free JavaScript library for conservative timestamp uncertainty and event ordering. [Download npm tarball](https://github.com/harsh-h4x/KlepsydraBounds/releases/tag/v0.1.0); not published to npm registry.
 
 ### Try the toolkit together
 
