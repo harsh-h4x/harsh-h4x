@@ -51,11 +51,11 @@ I teach cloud security and threat intelligence, investigate digital evidence, an
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| [**PraetorCloud**](https://github.com/harsh-h4x/PraetorCloud) | Cloud governance, Terraform review, cost estimates, authenticated approvals and persistent evidence history. | [Demo](https://harsh-h4x.github.io/demos/praetor/) · [Architecture](https://github.com/harsh-h4x/PraetorCloud/blob/main/docs/architecture.md) · [Benchmarks](https://github.com/harsh-h4x/PraetorCloud/blob/main/docs/benchmark.md) |
-| [**ARGUS Intelligence**](https://github.com/harsh-h4x/TabulaIntel) | Persistent evidence register, deduplication, analyst decisions, timelines and report exports. | [Demo](https://harsh-h4x.github.io/demos/argus/) · [Architecture](https://github.com/harsh-h4x/TabulaIntel/blob/main/docs/ARCHITECTURE.md) · [Benchmarks](https://github.com/harsh-h4x/TabulaIntel/blob/main/benchmarks/README.md) |
-| [**AegisLedger**](https://github.com/harsh-h4x/AegisLedger) | Bitcoin block metadata and authenticated case review with tenant-isolated PostgreSQL storage. | [Demo](https://harsh-h4x.github.io/demos/aegis/) · [Architecture](https://github.com/harsh-h4x/AegisLedger/blob/main/docs/ARCHITECTURE.md) · [Benchmarks](https://github.com/harsh-h4x/AegisLedger/blob/main/docs/BENCHMARK.md) |
+| [**PraetorCloud**](https://github.com/harsh-h4x/PraetorCloud) | Cloud governance, Terraform review, live Azure retail pricing comparisons, authenticated approvals and persistent evidence history. | [Demo](https://harsh-h4x.github.io/demos/praetor/) · [Architecture](https://github.com/harsh-h4x/PraetorCloud/blob/main/docs/architecture.md) · [Benchmarks](https://github.com/harsh-h4x/PraetorCloud/blob/main/docs/benchmark.md) |
+| [**ARGUS Intelligence**](https://github.com/harsh-h4x/TabulaIntel) | Persistent evidence register, deduplication, analyst decisions, public CISA catalog statistics and report exports. | [Demo](https://harsh-h4x.github.io/demos/argus/) · [Architecture](https://github.com/harsh-h4x/TabulaIntel/blob/main/docs/ARCHITECTURE.md) · [Benchmarks](https://github.com/harsh-h4x/TabulaIntel/blob/main/benchmarks/README.md) |
+| [**AegisLedger**](https://github.com/harsh-h4x/AegisLedger) | Live Bitcoin network metrics, durable aggregate history and authenticated case review with tenant-isolated PostgreSQL storage. | [Demo](https://harsh-h4x.github.io/demos/aegis/) · [Architecture](https://github.com/harsh-h4x/AegisLedger/blob/main/docs/ARCHITECTURE.md) · [Benchmarks](https://github.com/harsh-h4x/AegisLedger/blob/main/docs/BENCHMARK.md) |
 
-Public demo consoles and deployable backend services are distinct. All three repositories include service tests; the public authenticated backend deployments remain pending.
+The public browser demos and deployable backend services are distinct. Latest service integrations passed **19 GitHub Actions jobs** across [PraetorCloud](https://github.com/harsh-h4x/PraetorCloud/actions/runs/52125246701), [ARGUS](https://github.com/harsh-h4x/TabulaIntel/actions/runs/52124501276) and [AegisLedger](https://github.com/harsh-h4x/AegisLedger/actions/runs/52124365684). Live public-source retrieval was verified separately; production authenticated backend deployments remain pending.
 
 [Explore the Cyber Observatory ↗](https://harsh-h4x.github.io/#projects)
 
@@ -99,7 +99,7 @@ Reusable security utilities, tested APIs, and versioned packages.
 
 [**PalimpsestDelta**](https://github.com/harsh-h4x/PalimpsestDelta) — JSON snapshot revision comparison and deterministic report hashes.
 
-[**ConcordiaEvents**](https://github.com/harsh-h4x/ConcordiaEvents) — shared event schema for security evidence review and export.
+[**ConcordiaEvents**](https://github.com/harsh-h4x/ConcordiaEvents) — installable Python library and CLI for a shared security evidence event schema. [Wheel, source distribution and CI](https://github.com/harsh-h4x/ConcordiaEvents/actions/runs/52125144133); not yet published to PyPI.
 
 [**NoctuaIndex**](https://github.com/harsh-h4x/NoctuaIndex) — document indexing and citation CLI.
 
@@ -114,6 +114,19 @@ Reusable security utilities, tested APIs, and versioned packages.
 ### Try the toolkit together
 
 [**DefensiveOps Lab**](https://github.com/harsh-h4x/DefensiveOps-Lab) combines six pinned releases into a repeatable offline classroom exercise. It includes synthetic fixtures, a reproducible runner, SHA-256 package checks, tested outputs and an instructor worksheet. [See the verified run](https://github.com/harsh-h4x/DefensiveOps-Lab/blob/main/docs/verified-transcript.txt) · [Wiki & reusable template guide](https://github.com/harsh-h4x/DefensiveOps-Lab/wiki).
+
+### Interactive research and learning demos
+
+Open these browser workbenches directly; no installation required. Each displays its source, dataset or exercise context.
+
+| Workbench | Interactive demo |
+| --- | --- |
+| Seshat evidence benchmark | [Score answers and citations](https://harsh-h4x.github.io/demos/research/seshat/) |
+| Regional cloud status research | [Explore published research aggregates](https://harsh-h4x.github.io/demos/research/regional/) |
+| DefensiveOps | [Run six browser-based defensive exercises](https://harsh-h4x.github.io/demos/research/defensiveops/) |
+| Vintage Model Lab | [Try the PocketAlert classifier](https://harsh-h4x.github.io/demos/research/models/) |
+
+[Browser QA](https://github.com/harsh-h4x/harsh-h4x.github.io/actions/runs/52116975406) · [Pages deployment](https://github.com/harsh-h4x/harsh-h4x.github.io/actions/runs/52116973883)
 
 ### Verified product demos
 
