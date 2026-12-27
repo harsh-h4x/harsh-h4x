@@ -23,6 +23,16 @@ I work on cloud security, threat intelligence, Windows forensics and security to
 
 ## `> ls ./projects`
 
+### Featured engineering demonstrations
+
+| Project | Recruiter walkthrough |
+| --- | --- |
+| [**PraetorCloud**](https://github.com/harsh-h4x/PraetorCloud) | Offline Terraform-plan and FinOps review; synthetic cost assumptions, budget gates, manual acknowledgement and a local dashboard. No cloud deployment. |
+| [**TabulaIntel**](https://github.com/harsh-h4x/TabulaIntel) | Local Python/SQLite evidence review: deduplication, UTC timeline, analyst review and HTML/intelligence-brief exports with fictional data. No live intelligence feeds or enterprise identity controls. |
+| [**PalimpsestDelta**](https://github.com/harsh-h4x/PalimpsestDelta) | Dependency-free Python JSON snapshot revision comparison and deterministic report hashes. |
+
+[See the curated portfolio ↗](https://harsh-h4x.github.io/#projects)
+
 <a href="https://github.com/harsh-h4x/NoteGhost">
   <img src="./assets/noteghost-card.svg" alt="NoteGhost: Windows Notepad artifact recovery and verifiable evidence exports" width="100%">
 </a>
