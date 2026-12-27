@@ -1,178 +1,23 @@
-<p align="center">
-  <img src="./assets/terminal.gif" alt="Harsh H4X • Cloud security, digital forensics and threat intelligence" width="100%">
-</p>
-<p align="center">
-  <a href="https://github.com/harsh-h4x?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-111820?style=for-the-badge&logo=github&logoColor=7DFFB3"></a>
-  <a href="https://github.com/harsh-h4x/NoteGhost"><img alt="NoteGhost" src="https://img.shields.io/badge/NOTEGHOST-111820?style=for-the-badge&logo=rust&logoColor=7DFFB3"></a>
-  <a href="https://hits.sh/github.com/harsh-h4x/"><img alt="Profile hits (not unique visitors)" src="https://hits.sh/github.com/harsh-h4x.svg?style=for-the-badge&label=PROFILE%20HITS&color=16271f&labelColor=111820"></a>
-</p>
+# Harsh Sharma
 
-**[Explore the live interactive project portfolio ↗](https://harsh-h4x.github.io/)**
+**Cloud security, threat intelligence & digital forensics**
 
-## `> whoami`
+I teach practical cloud security and threat intelligence, and build open-source tools for evidence review, security engineering and reproducible research.
 
-**Harsh Sharma** · Cybersecurity practitioner and instructor.
+[Interactive portfolio](https://harsh-h4x.github.io/) · [LinkedIn](https://www.linkedin.com/in/harsh-sharma-8146922a6/) · [GitHub projects](https://github.com/harsh-h4x?tab=repositories)
 
-I work on cloud security, threat intelligence, Windows forensics and security tooling. I teach practical cybersecurity, investigate evidence, and build small tools that solve real problems. I prefer reproducible findings over exaggerated claims.
+## Selected projects
 
-```text
-[FOCUS]   Cloud security / DFIR / Threat intelligence
-[BUILD]   Open-source security utilities and defensive workflows
-[METHOD]  Inspect > Verify > Document > Improve
-```
+- **[NoteGhost](https://github.com/harsh-h4x/NoteGhost)** — Rust-based Windows Notepad artifact review and recovery, with verifiable evidence exports. [CLI walkthrough](https://github.com/harsh-h4x/NoteGhost/blob/main/docs/CLI_DEMO.md) · [Release](https://github.com/harsh-h4x/NoteGhost/releases)
+- **[PraetorCloud](https://github.com/harsh-h4x/PraetorCloud)** — Review cloud inventory changes, Terraform plans, cost estimates and policy evidence. [Interactive demo](https://harsh-h4x.github.io/demos/praetor/)
+- **[ARGUS Intelligence](https://github.com/harsh-h4x/TabulaIntel)** — Structured evidence triage, deduplication, timelines and analyst briefs. [Interactive demo](https://harsh-h4x.github.io/demos/argus/)
+- **[RelicGate](https://github.com/harsh-h4x/RelicGate)** — Release integrity, artifact manifest and SBOM evidence checks for CI/CD. [PyPI](https://pypi.org/project/relicgate/)
+- **[RegionalCloudStatus-Lab](https://github.com/harsh-h4x/RegionalCloudStatus-Lab)** — Longitudinal measurement research on temporal leakage in public cloud incident records. [Manuscript and reproducibility materials](https://github.com/harsh-h4x/RegionalCloudStatus-Lab#manuscript-and-methods) (author-review, not peer reviewed).
 
-## `> ls ./projects`
+**Additional engineering labs:** [AegisLedger](https://github.com/harsh-h4x/AegisLedger) (fictional ledger review) · [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) ([crates.io](https://crates.io/crates/chronotriage)) · [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) ([PyPI](https://pypi.org/project/runbookquill/)) · [AI experiments and datasets](https://huggingface.co/Vintageitself).
 
-### Featured engineering demonstrations
+**Tools:** Python · Rust · Linux · AWS · Azure · GCP · Terraform · Kubernetes · GitHub Actions · Wireshark
 
-| Project | Recruiter walkthrough |
-| --- | --- |
-| [**PraetorCloud**](https://github.com/harsh-h4x/PraetorCloud) | Offline Terraform-plan and FinOps review; synthetic cost assumptions, budget gates, manual acknowledgement and a local dashboard. No cloud deployment. |
-| [**TabulaIntel**](https://github.com/harsh-h4x/TabulaIntel) | Local Python/SQLite evidence review: deduplication, UTC timeline, analyst review and HTML/intelligence-brief exports with fictional data. No live intelligence feeds or enterprise identity controls. |
-| [**PalimpsestDelta**](https://github.com/harsh-h4x/PalimpsestDelta) | Dependency-free Python JSON snapshot revision comparison and deterministic report hashes. |
+[Public issue reports](https://github.com/issues?q=is%3Aissue+author%3Aharsh-h4x) · [Open-source pull requests](https://github.com/pulls?q=is%3Apr+author%3Aharsh-h4x)
 
-[See the curated portfolio ↗](https://harsh-h4x.github.io/#projects)
-
-<a href="https://github.com/harsh-h4x/NoteGhost">
-  <img src="./assets/noteghost-card.svg" alt="NoteGhost: Windows Notepad artifact recovery and verifiable evidence exports" width="100%">
-</a>
-
-<p align="left">
-  <a href="https://github.com/harsh-h4x/NoteGhost"><img alt="Repository stars" src="https://img.shields.io/github/stars/harsh-h4x/NoteGhost?style=flat-square&color=70e5a5&label=stars"></a>
-  <a href="https://github.com/harsh-h4x/NoteGhost/network/members"><img alt="Repository forks" src="https://img.shields.io/github/forks/harsh-h4x/NoteGhost?style=flat-square&color=70e5a5&label=forks"></a>
-  <a href="https://github.com/harsh-h4x/NoteGhost/actions"><img alt="NoteGhost CI" src="https://github.com/harsh-h4x/NoteGhost/actions/workflows/ci.yml/badge.svg"></a>
-</p>
-
-**NoteGhost** is an open-source, read-only Windows utility for exploring surviving Notepad artifacts, retained edits, Recycle Bin records and experimental NTFS recovery. Its offline CLI exports evidence bundles with SHA-256 verification. The current source is a release candidate; recovery is not guaranteed.
-
-[Explore source](https://github.com/harsh-h4x/NoteGhost) · [Download release candidate](https://github.com/harsh-h4x/NoteGhost/releases/tag/v1.0.0-rc.1) · [GitHub Package (CLI)](https://github.com/users/harsh-h4x/packages/container/package/noteghost-cli) · [Report a synthetic reproduction](https://github.com/harsh-h4x/NoteGhost/issues/new/choose)
-
-### Defensive engineering utilities
-
-Six distinct open-source preview projects with reusable APIs, test suites and versioned packages. Built for authorized, offline workflows; releases document their capabilities and limitations.
-
-| Project | Practical use | Package |
-| --- | --- | --- |
-| [RelicGate](https://github.com/harsh-h4x/RelicGate) | Release integrity, required artifacts and basic SBOM evidence checks | [PyPI](https://pypi.org/project/relicgate/0.3.0/) · [wheel/sdist](https://github.com/harsh-h4x/RelicGate/releases/tag/v0.3.0) · [GHCR](https://github.com/users/harsh-h4x/packages/container/package/relicgate) |
-| [ShareLog Scrub](https://github.com/harsh-h4x/sharelog-scrub) | Redact common identifiers in explicitly supplied log copies before sharing | [PyPI](https://pypi.org/project/sharelog-scrub/0.3.1/) · [wheel/sdist](https://github.com/harsh-h4x/sharelog-scrub/releases/tag/v0.3.1) |
-| [ConfigTally](https://github.com/harsh-h4x/ConfigTally) | Compare two supplied JSON configuration snapshots | [Go package docs](https://pkg.go.dev/github.com/harsh-h4x/ConfigTally@v0.3.0) · [binaries](https://github.com/harsh-h4x/ConfigTally/releases/tag/v0.3.0) |
-| [WinEventLedger](https://github.com/harsh-h4x/WinEventLedger) | Privacy-conscious Windows Event XML summary from authorized exports | [Official Go package](https://pkg.go.dev/github.com/harsh-h4x/WinEventLedger@v0.1.0) · [binaries](https://github.com/harsh-h4x/WinEventLedger/releases/tag/v0.1.0) |
-| [ChronoTriage](https://github.com/harsh-h4x/ChronoTriage) | Organize supplied event exports into a reproducible incident timeline | [crates.io](https://crates.io/crates/chronotriage/0.3.0) · [release](https://github.com/harsh-h4x/ChronoTriage/releases/tag/v0.3.0) |
-| [RunbookQuill](https://github.com/harsh-h4x/RunbookQuill) | Read and search curated IT runbooks through a read-only MCP server | [PyPI](https://pypi.org/project/runbookquill/0.3.0/) · [wheel/sdist](https://github.com/harsh-h4x/RunbookQuill/releases/tag/v0.3.0) |
-
-### MCP tools & AI development
-
-| Project | Scope | Release |
-| --- | --- | --- |
-| [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
-| [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
-| [PermitLedger](https://github.com/harsh-h4x/PermitLedger) | Offline audit of sanitized agent approvals and supplied action observations; no execution or live authorization | [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/PermitLedger/releases/tag/v0.1.0) |
-| [SeshatRecordBench](https://github.com/harsh-h4x/SeshatRecordBench) | Synthetic evidence-reasoning benchmark; 60 fictional cases and deterministic scoring | [GitHub release](https://github.com/harsh-h4x/SeshatRecordBench/releases/tag/v0.1.1) · [Hugging Face dataset](https://huggingface.co/datasets/Vintageitself/SeshatRecordBench) · [Interactive demo](https://huggingface.co/spaces/Vintageitself/SeshatRecordBench-Demo) |
-
-### Evidence integrity and reproducibility
-
-[**ReceiptChainLab**](https://github.com/harsh-h4x/ReceiptChainLab) — an offline educational hash-chain receipt verifier with synthetic fixtures, sample reports and 20 passing unit tests. This is not a distributed blockchain or audited production system.
-
-[**MerkleCaseChain**](https://github.com/harsh-h4x/MerkleCaseChain) — offline educational evidence ledger with Merkle proofs, hash-linked batches and simulated local voting; Python CLI/library and two read-only MCP tools. [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/MerkleCaseChain/releases/tag/v0.1.0). Not a distributed consensus implementation or production authenticity guarantee.
-
-[**RelicGate GitHub Action**](https://github.com/harsh-h4x/RelicGate/blob/main/docs/GITHUB_ACTION.md) — a local release integrity integration, verified with synthetic tests; no Marketplace listing claimed.
-
-[**KlepsydraBounds**](https://github.com/harsh-h4x/KlepsydraBounds) — dependency-free JavaScript library for conservative timestamp uncertainty and event ordering. [Download npm tarball](https://github.com/harsh-h4x/KlepsydraBounds/releases/tag/v0.1.0); not published to npm registry.
-
-### Try the toolkit together
-
-[**DefensiveOps Lab**](https://github.com/harsh-h4x/DefensiveOps-Lab) combines six pinned releases into a repeatable offline classroom exercise. It includes synthetic fixtures, a reproducible runner, SHA-256 package checks, tested outputs and an instructor worksheet. [See the verified run](https://github.com/harsh-h4x/DefensiveOps-Lab/blob/main/docs/verified-transcript.txt) · [Wiki & reusable template guide](https://github.com/harsh-h4x/DefensiveOps-Lab/wiki).
-
-### Verified product demos
-
-Each demo is a replay of real output with synthetic inputs, not a simulated production incident. Inspect the commands, transcript, and limitations in the linked project.
-
-| Tool | Demo |
-| --- | --- |
-| NoteGhost | [Offline CLI workflow](https://github.com/harsh-h4x/NoteGhost/blob/main/docs/CLI_DEMO.md) |
-| RunbookQuill | [MCP search and section retrieval](https://github.com/harsh-h4x/RunbookQuill/blob/main/assets/terminal-demo.gif) |
-| RelicGate | [Integrity verification, success and mismatch](https://github.com/harsh-h4x/RelicGate/blob/main/assets/terminal-demo.gif) |
-| ShareLog Scrub | [Redaction and no-overwrite protection](https://github.com/harsh-h4x/sharelog-scrub/blob/main/assets/terminal-demo.gif) |
-| ConfigTally | [Configuration drift](https://github.com/harsh-h4x/ConfigTally/blob/main/docs/synthetic-workflow.md) |
-| WinEventLedger | [Event XML summary](https://github.com/harsh-h4x/WinEventLedger/blob/main/docs/synthetic-workflow.md) |
-| ChronoTriage | [Incident timeline](https://github.com/harsh-h4x/ChronoTriage/blob/main/docs/synthetic-workflow.md) |
-| EnterpriseOps-MCP | [Five MCP tools across three servers](https://github.com/harsh-h4x/EnterpriseOps-MCP/tree/main/docs/demo) |
-| DefensiveOps Lab | [Integrated synthetic lab](https://github.com/harsh-h4x/DefensiveOps-Lab/tree/main/docs/demo) |
-| ThinkDock | [Offline mock-provider demo](https://github.com/harsh-h4x/ThinkDock/blob/main/docs/OFFLINE_DEMO.md) |
-| ReceiptChainLab | [Receipt verification and tamper rejection](https://github.com/harsh-h4x/ReceiptChainLab/blob/main/assets/terminal-demo.gif) |
-| Vintage Model Lab | [Toy-fixture inference and abstention](https://github.com/harsh-h4x/Vintage-Model-Lab/blob/main/assets/terminal-demo.gif) |
-| PermitLedger | [Synthetic audit transcript](https://github.com/harsh-h4x/PermitLedger/blob/main/assets/terminal-demo.txt) |
-| MerkleCaseChain | [Synthetic Merkle proof and simulated voting demo](https://github.com/harsh-h4x/MerkleCaseChain/blob/main/docs/demo-transcript.txt) |
-
-## `> ls ./models`
-
-<p align="left"><a href="https://huggingface.co/Vintageitself"><img alt="Hugging Face model portfolio" src="https://img.shields.io/badge/Hugging%20Face-Vintageitself-FFC84D?style=for-the-badge&amp;logo=huggingface"></a></p>
-
-[**Vintage Model Lab**](https://github.com/harsh-h4x/Vintage-Model-Lab) — model provenance, local inference and evaluation scripts, and tested synthetic fixtures. Model weights remain in their original Hugging Face repositories.
-
-### VintageLite 1.5B IT — local GGUF
-
-[![Model weights](https://img.shields.io/badge/GGUF-Q4__K__M-70e5a5?style=flat-square)](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF) · [Model card and download](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF)
-
-A compact instruction-model experiment based on Qwen2.5 1.5B, with custom quantization calibration for local inference. It is a derivative quantization, not a newly pretrained foundation model.
-
-- **Artifact:** `VintageLite-1.5B-Q4_K_M.gguf` · 1,117,327,488 bytes (~1.12 GB).
-- **Runtime:** llama.cpp-compatible GGUF inference. A Colab smoke run completed 102 generated tokens at 7.40 tokens/s; hardware/thread settings were not recorded, so this is not a comparative benchmark.
-- **Integrity:** SHA-256 `ab6a8463765fa5bf904a7aa5e45e9b9b7abde893d70336ca8210b23ed253c913`.
-
-### PocketAlert — tiny classifier prototype
-
-[Model card](https://huggingface.co/Vintageitself/PocketAlert) · [Interactive Space](https://huggingface.co/spaces/Vintageitself/PocketAlert)
-
-A lightweight experimental classifier for alert triage, with a 1,496-byte artifact and a browser demonstration. Trained on 32 synthetic examples and evaluated on 16 synthetic holdout examples (15/16 correct). This is a demonstration, not a real-world accuracy or production-readiness claim.
-
-
-## `> cat ./research-ledger`
-
-[**Temporal Leakage in Regional Cloud Incident Benchmarks**](https://github.com/harsh-h4x/RegionalCloudStatus-Lab) — longitudinal author-review research manuscript and reproducibility companion: 5,023 valid archival snapshots, 200 eligible incidents and 811 active updates. Independently calculated from the pinned public archive; five figures, LaTeX source and aggregate result tables. Not peer reviewed; no DOI or journal acceptance claimed.
-
-Public research contributions and issue reports, with links to the original records. Status reflects the public tracker; a report is not a claim of a confirmed CVE or bounty.
-
-| Research / contribution | Activity | Status |
-| --- | --- | --- |
-| [EndeavourOS PKGBUILDS #386](https://github.com/endeavouros-team/PKGBUILDS/issues/386) | Security issue report concerning privileged command construction | Reported / open |
-| [nbind #145](https://github.com/charto/nbind/issues/145) | Runtime crash issue report | Reported / open |
-| [NoteGhost #1](https://github.com/harsh-h4x/NoteGhost/pull/1) | Open-source forensic recovery and evidence-review release candidate | Merged |
-| [FirstIssue.dev #182](https://github.com/anmolsah/firstissue.dev/pull/182) | Documentation contribution: reviewing draft PRs with GitHub CLI | Merged upstream |
-| [Microsoft WinGet #517218](https://github.com/microsoft/winget-pkgs/pull/517218) | NoteGhost preview package contribution | Submitted / open |
-
-I document reproducible findings and support responsible disclosure. Private vulnerability reports, client evidence and pending embargoed details are intentionally not published here.
-
-[Public issue activity](https://github.com/issues?q=is%3Aissue+author%3Aharsh-h4x) · [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3Aharsh-h4x)
-
-## `> cat ./toolbox`
-
-<details open>
-<summary><strong>Cloud & infrastructure</strong></summary>
-<br>
-AWS · Azure · GCP · Docker · Kubernetes · Terraform · GitHub Actions · Linux
-</details>
-<details>
-<summary><strong>Threat intelligence & DFIR</strong></summary>
-<br>
-MITRE ATT&amp;CK · IOC analysis · Sigma · Wireshark · Ghidra · OSINT · Incident timelines
-</details>
-<details>
-<summary><strong>Engineering</strong></summary>
-<br>
-Rust · Python · Bash · SQL · Git · FastAPI · TypeScript
-</details>
-
-## `> github-cli dash`
-
-<p align="center">
-  <a href="https://github.com/harsh-h4x?tab=overview"><img alt="Live terminal dashboard: public profile, GitHub activity, streak and languages" src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=harsh-h4x&amp;theme=mac&amp;exclude=nbind,harsh-h4x" width="100%"></a>
-</p>
-
-<sub>Dashboard powered by <a href="https://github.com/seuthootDev/github-readme-insight-terminal-ascii">GitHub README Insight Terminal ASCII</a>, featured in the <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Awesome GitHub Profile README</a> collection. Public GitHub data is cached; the profile-hit badge counts requests, not unique visitors. <a href="https://github.com/harsh-h4x?tab=overview">Native contributions</a> remain the underlying activity record. The language mix excludes the profile repository and the nbind fork.</sub>
-
-## `> connect`
-
-Feedback, ideas and contributions are welcome on my public repositories. Use authorized environments, synthetic reproductions and responsible disclosure. No private evidence in public issues.
-
-<p align="center"><sub>harsh-h4x // build with evidence, not noise.</sub></p>
+Project documentation contains implementation details, tests and limitations.
