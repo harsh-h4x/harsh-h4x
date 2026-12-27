@@ -42,7 +42,7 @@ I teach cloud security and threat intelligence, investigate digital evidence, an
 ## `> cat ./experience`
 
 - **Cloud Security & Threat Intelligence Instructor · Techonquer** — practical training in cloud infrastructure, security operations and intelligence analysis.
-- **Co-founder · TraceBash** — co-founded a capture-the-flag team (former affiliation), with experience in collaborative cybersecurity challenges.
+- **Co-founder · TraceBash** — co-founded a capture-the-flag team and participated in collaborative cybersecurity challenges; left on 11 September.
 - **Open-source security engineering** — I maintain security utilities, publish packages, and contribute to public projects.
 
 ## `> ls ./projects`
