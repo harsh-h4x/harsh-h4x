@@ -57,7 +57,7 @@ Six distinct open-source preview projects with reusable APIs, test suites and ve
 | [EnterpriseOps-MCP](https://github.com/harsh-h4x/EnterpriseOps-MCP) | ChangeBrief, ContractDesk and SBOMRuleLedger: read-only, bounded review tools for IT change readiness, JSON contracts and software license policy | [GitHub wheels and skills](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases/tag/v0.1.0) |
 | [ThinkDock](https://github.com/harsh-h4x/ThinkDock) | Multi-provider coding workspace preview; offline tests verified, live providers not yet validated | [v0.1.1](https://github.com/harsh-h4x/ThinkDock/releases/tag/v0.1.1) |
 | [PermitLedger](https://github.com/harsh-h4x/PermitLedger) | Offline audit of sanitized agent approvals and supplied action observations; no execution or live authorization | [v0.1.0 wheel/sdist](https://github.com/harsh-h4x/PermitLedger/releases/tag/v0.1.0) |
-| [SeshatRecordBench](https://github.com/harsh-h4x/SeshatRecordBench) | Synthetic evidence-reasoning benchmark; 60 fictional cases and deterministic scoring | [GitHub release](https://github.com/harsh-h4x/SeshatRecordBench/releases/tag/v0.1.0) · [Hugging Face dataset](https://huggingface.co/datasets/Vintageitself/SeshatRecordBench) |
+| [SeshatRecordBench](https://github.com/harsh-h4x/SeshatRecordBench) | Synthetic evidence-reasoning benchmark; 60 fictional cases and deterministic scoring | [GitHub release](https://github.com/harsh-h4x/SeshatRecordBench/releases/tag/v0.1.1) · [Hugging Face dataset](https://huggingface.co/datasets/Vintageitself/SeshatRecordBench) · [Interactive demo](https://huggingface.co/spaces/Vintageitself/SeshatRecordBench-Demo) |
 
 ### Evidence integrity and reproducibility
 
