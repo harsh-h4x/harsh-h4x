@@ -165,6 +165,21 @@ A compact instruction-model experiment based on Qwen2.5 1.5B, with custom quanti
 - **Runtime:** llama.cpp-compatible GGUF inference. A Colab smoke run completed 102 generated tokens at 7.40 tokens/s; hardware/thread settings were not recorded, so this is not a comparative benchmark.
 - **Integrity:** SHA-256 `ab6a8463765fa5bf904a7aa5e45e9b9b7abde893d70336ca8210b23ed253c913`.
 
+### Soter-12B-Vision — defensive multimodal SOC research
+
+[![Hugging Face model](https://img.shields.io/badge/Model-LoRA%20adapter-FFC84D?style=flat-square&logo=huggingface)](https://huggingface.co/Vintageitself/Soter-12B-Vision) · [Model card and evaluation](https://huggingface.co/Vintageitself/Soter-12B-Vision)
+
+An experimental text-and-image SOC triage adapter for the Pixtral-12B base. Approximately 4.9 million trained parameters on a 12.7B-parameter base; adapter weights require the compatible base model.
+
+- **Held-out pilot:** 18/24 synthetic cases classified correctly; 24/24 valid JSON outputs.
+- **Scope:** Defensive evidence interpretation and analyst review. This is a small synthetic evaluation, not production detection validation.
+
+### Soter-EvidenceBench — evidence-policy reasoning dataset
+
+[![Hugging Face dataset](https://img.shields.io/badge/Dataset-1%2C620%20examples-70e5a5?style=flat-square&logo=huggingface)](https://huggingface.co/datasets/Vintageitself/Soter-EvidenceBench) · [Dataset card and scoring](https://huggingface.co/datasets/Vintageitself/Soter-EvidenceBench)
+
+1,620 synthetic defensive evidence-policy reasoning examples, with 540 examples in each of the train, validation and test splits and disjoint scenario families between splits. Includes a deterministic scorer and generator under CC BY 4.0; no comparative model result is claimed.
+
 ### PocketAlert — tiny classifier prototype
 
 [Model card](https://huggingface.co/Vintageitself/PocketAlert) · [Interactive Space](https://huggingface.co/spaces/Vintageitself/PocketAlert)
