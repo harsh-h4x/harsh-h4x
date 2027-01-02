@@ -199,7 +199,8 @@ Public research contributions and issue reports, with links to the original reco
 | [nbind #145](https://github.com/charto/nbind/issues/145) | Runtime crash issue report | Reported · see tracker |
 | [NoteGhost #1](https://github.com/harsh-h4x/NoteGhost/pull/1) | Open-source forensic recovery and evidence-review release candidate | Merged |
 | [FirstIssue.dev #182](https://github.com/anmolsah/firstissue.dev/pull/182) | Documentation contribution: reviewing draft PRs with GitHub CLI | Merged upstream |
-| [Microsoft WinGet #517218](https://github.com/microsoft/winget-pkgs/pull/517218) | NoteGhost preview package contribution | Submitted · see tracker |
+| [Microsoft WinGet #517218](https://github.com/microsoft/winget-pkgs/pull/517218) | NoteGhost preview package manifest | Merged upstream · catalog availability pending |
+| [FOSSASIA Scrum Helper #1070](https://github.com/fossasia/scrum_helper/issues/1070) | Proposed Gujarati browser-extension localization | Completed by another contributor in [#1084](https://github.com/fossasia/scrum_helper/pull/1084) |
 
 I document reproducible findings and support responsible disclosure. Private vulnerability reports, client evidence and pending embargoed details are intentionally not published here.
 
